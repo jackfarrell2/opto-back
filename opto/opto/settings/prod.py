@@ -8,8 +8,8 @@ sys.path.append(str(PASS_PARENT_DIR))
 import db_info  # noqa
 
 SECRET_KEY = os.environ["DJANGO_SECRET_KEY"]
-DEBUG = False
-ALLOWED_HOSTS = ['apidfsopto.xyz', 'www.apidfsopto.xyz', '104.131.2.205']
+DEBUG = True
+ALLOWED_HOSTS = ['apidfsopto.xyz', 'www.apidfsopto.xyz', '157.245.129.34']
 STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
 
 CORS_ALLOWED_ORIGINS = [
